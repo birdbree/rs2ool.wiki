@@ -105,6 +105,7 @@ A bone's pivot is the centroid of its vertices in the rest mesh (scale baked in)
 
 - [Clips](Conversion-clips): keys computed against these bones and pivots.
 - [Validation](Conversion-validation): the bone summary in `validation.json`.
+- [Inference](Conversion-inference): the same label-to-region table, used to place items in equipment slots.
 - [Explorer](Tools-explorer#vertex-colours-and-bones): **View › Bones** draws the bones and pivots on the converted creature as it plays.
 - [Animation](Client-animation): how the original client applies frame bases.
 - [Glossary](Glossary): label, transform slot, rig.

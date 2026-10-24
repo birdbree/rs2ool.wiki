@@ -23,7 +23,7 @@ Implemented in [`rs2convert::creature`](https://github.com/birdbree/rs2ool/blob/
 `creature::npc` builds NPC `id` from its `npc.dat` entry:
 
 1. Decode each model the definition lists, merge them and recolour.
-2. Collect the sequences: stand, walk, walk back, walk left and walk right, whichever are present, followed by any extra ids passed with `--seq`. `npc.dat` names no other animations, so extras have to be given by hand. Repeated ids are dropped, and the first one is kept.
+2. Collect the sequences: stand, walk, walk back, walk left and walk right, whichever are present, followed by any extra ids passed with `--seq`. `npc.dat` names no other animations, so extras have to be given by hand ([Inference](Conversion-inference) covers finding candidates). Repeated ids are dropped, and the first one is kept.
 3. Take the scale as `[scale_xz, scale_y, scale_xz]`, where 128 is 1.
 4. Use the definition's name, or `npc <id>` when it has none.
 
@@ -74,4 +74,5 @@ The rigs and clips come from `pipeline::convert`, which converts the rest model,
 - [Assembly](Client-assembly): how the original client merges, recolours and scales.
 - [NPC](Record-npc) and [Identity kit](Record-idk): the source definitions.
 - [Rig inference](Conversion-rig-inference): bones from the creature's frames.
+- [Inference](Conversion-inference): candidate sequences for an NPC beyond the ones it names.
 - [Models](Pack-models), [Rigs](Pack-rigs) and [Record ids](Pack-record-ids): record layouts and id namespaces.

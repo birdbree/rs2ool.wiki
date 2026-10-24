@@ -89,4 +89,5 @@ The explorer plays an npc's sequences when they resolve, and otherwise shows the
 - [Model assembly](Client-assembly): welding, recolours, scale after animation.
 - [Creature conversion](Conversion-creatures): from the assembled creature to model, rig and clips.
 - [Seq](Record-seq): the sequence definitions the anim fields point to.
+- [Inference](Conversion-inference): finding the sequences an NPC plays beyond the ones it names.
 - [Pack commands](Tools-pack-commands): `rs2ool pack npc` and its flags.

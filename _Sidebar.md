@@ -68,6 +68,7 @@
 - [Floors](Conversion-floors)
 - [Textures and sprites](Conversion-textures-and-sprites)
 - [Determinism](Conversion-determinism)
+- [Inference](Conversion-inference)
 
 **[Using rs2ool](Tools)**
 

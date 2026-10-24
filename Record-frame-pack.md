@@ -113,3 +113,4 @@ The versionlist's `anim_index` is **not** this map. It's one `u16` per global fr
 - [Models](Record-model): the vertex and face labels the base refers to.
 - [Versionlist](Cache-versionlist): `anim_index` and the per-file tables.
 - [Rig inference](Conversion-rig-inference) and [clips](Conversion-clips): how frames become rigs and clips.
+- [Inference](Conversion-inference): frame-base families, and how they narrow which sequences fit a model.

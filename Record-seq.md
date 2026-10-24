@@ -91,3 +91,4 @@ How the original client steps through frames, loops and interleaves is on [anima
 - [Config archives](Cache-config): sequential types and unknown opcodes.
 - [Clips](Conversion-clips): how a sequence becomes a clip.
 - [Spot animations](Record-spotanim): definitions that refer to a sequence.
+- [Inference](Conversion-inference): working out which NPCs a sequence is for, which the cache doesn't say.

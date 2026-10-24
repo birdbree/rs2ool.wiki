@@ -131,3 +131,4 @@ Morph children are decoded and their models converted along with the requested i
 - [Object conversion](Conversion-objects): states, transitions, collision and kits in detail.
 - [Map](Record-map): where placement types and rotations come from.
 - [Seq](Record-seq): the sequences `animation` refers to.
+- [Inference](Conversion-inference): other sequences a location's model could play.
