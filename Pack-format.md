@@ -25,12 +25,12 @@ The kind number is stored in the container header; the kind name is used in the 
 | 5 | `objects` | [Objects](Pack-objects) |
 | 6 | `kits` | [Kits](Pack-kits) |
 | 7 | `rigs` | [Rigs](Pack-rigs) |
-| 8 | `items` | Reserved: no record layout implemented |
+| 8 | `items` | [Items](Pack-items) |
 | 9 | `anims` | [Anims](Pack-anims): one animation clip per record |
 | 10 | `fluids` | Reserved: no record layout implemented |
 | 11 | `strings` | [Strings](Pack-strings): string tables |
 
-Kinds 8 (`items`) and 10 (`fluids`) are valid kind numbers: the container reader accepts them and a loose directory can name them. No record encoder or decoder exists for them, and no `rs2ool pack` command writes them.
+Kind 10 (`fluids`) is a valid kind number: the container reader accepts it and a loose directory can name it. No record encoder or decoder exists for it, and no `rs2ool pack` command writes it.
 
 Which ids each kind uses, and the reserved ids within them, are on [Record ids](Pack-record-ids).
 

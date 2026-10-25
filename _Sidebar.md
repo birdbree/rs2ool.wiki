@@ -47,6 +47,7 @@
 - [Pack container](Pack-container)
 - [Record ids](Pack-record-ids)
 - [Anims](Pack-anims)
+- [Items](Pack-items)
 - [Kits](Pack-kits)
 - [Materials](Pack-materials)
 - [Models](Pack-models)
