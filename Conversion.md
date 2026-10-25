@@ -19,6 +19,7 @@ All conversion code lives in [`rs2convert`](Crate-rs2convert) ([`crates/rs2conve
 - [Textures and sprites](Conversion-textures-and-sprites): the texture atlas, texture materials, sprites and font glyphs.
 - [Determinism](Conversion-determinism): why two runs produce byte-identical packs.
 - [Inference](Conversion-inference): links the cache doesn't store (which sequences animate an NPC, an item's equipment slot) and how they can be inferred.
+- [Structures](Conversion-structures): whole buildings found in the map, with their rooms, doors, walls, roofs and contents, as blueprints.
 
 ## Source to record mapping
 

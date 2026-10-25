@@ -70,6 +70,7 @@
 - [Textures and sprites](Conversion-textures-and-sprites)
 - [Determinism](Conversion-determinism)
 - [Inference](Conversion-inference)
+- [Structures](Conversion-structures)
 
 **[Using rs2ool](Tools)**
 
