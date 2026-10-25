@@ -71,6 +71,7 @@
 - [Determinism](Conversion-determinism)
 - [Inference](Conversion-inference)
 - [Structures](Conversion-structures)
+- [Structure purposes](Conversion-structure-purposes)
 
 **[Using rs2ool](Tools)**
 
