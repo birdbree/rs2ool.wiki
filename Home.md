@@ -51,6 +51,7 @@ This wiki covers the tools and also the formats themselves. If you're here to un
   - [Examples](Tools-examples): one per subcommand.
   - [`rs2ool cache`](Tools-cache-commands) and [what a dump writes](Tools-dump-output).
   - [`rs2ool pack`](Tools-pack-commands).
+  - [Captions](Tools-captions): describing sequences with a vision model you run.
   - [The explorer](Tools-explorer).
 - [Crates](Crates): [rs2cache](Crate-rs2cache), [contentpack](Crate-contentpack), [rs2convert](Crate-rs2convert), [rs2classic](Crate-rs2classic), [rs2ool](Crate-rs2ool).
 - [Development](Development): [testing](Development-testing) and [conventions](Development-conventions).

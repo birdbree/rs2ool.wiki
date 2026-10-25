@@ -77,6 +77,7 @@
 - [Cache commands](Tools-cache-commands)
 - [Dump output](Tools-dump-output)
 - [Pack commands](Tools-pack-commands)
+- [Captions](Tools-captions)
 - [Explorer](Tools-explorer)
 
 **[Crates](Crates)**
