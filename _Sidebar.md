@@ -55,6 +55,7 @@
 - [Rigs](Pack-rigs)
 - [Sprites](Pack-sprites)
 - [Strings](Pack-strings)
+- [Structures](Pack-structures)
 - [Textures](Pack-textures)
 
 **[Conversion](Conversion)**
