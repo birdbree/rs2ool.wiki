@@ -43,7 +43,7 @@ This wiki covers the tools and also the formats themselves. If you're here to un
   - [Container](Pack-container) and [record ids](Pack-record-ids).
   - Records: [models](Pack-models), [materials](Pack-materials), [textures](Pack-textures), [sprites](Pack-sprites), [objects](Pack-objects), [kits](Pack-kits), [strings](Pack-strings), [rigs](Pack-rigs), [anims](Pack-anims).
 - [Conversion](Conversion): how cache records become pack records.
-  - [Palette](Conversion-palette), [models](Conversion-models), [creatures](Conversion-creatures), [rig inference](Conversion-rig-inference), [clips](Conversion-clips), [validation](Conversion-validation), [objects](Conversion-objects), [floors](Conversion-floors), [textures and sprites](Conversion-textures-and-sprites), [determinism](Conversion-determinism), [inference](Conversion-inference), [structures](Conversion-structures), [structure purposes](Conversion-structure-purposes).
+  - [Palette](Conversion-palette), [models](Conversion-models), [creatures](Conversion-creatures), [rig inference](Conversion-rig-inference), [clips](Conversion-clips), [validation](Conversion-validation), [objects](Conversion-objects), [floors](Conversion-floors), [textures and sprites](Conversion-textures-and-sprites), [determinism](Conversion-determinism), [inference](Conversion-inference), [structures](Conversion-structures), [structure purposes](Conversion-structure-purposes), [structure profiles](Conversion-structure-profiles).
 
 ## Tools and crates
 

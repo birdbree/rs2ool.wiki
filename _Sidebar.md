@@ -72,6 +72,7 @@
 - [Inference](Conversion-inference)
 - [Structures](Conversion-structures)
 - [Structure purposes](Conversion-structure-purposes)
+- [Structure profiles](Conversion-structure-profiles)
 
 **[Using rs2ool](Tools)**
 

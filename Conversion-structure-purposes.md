@@ -278,3 +278,4 @@ By the built-in forests (which learned from these same structures, so this shows
 - [Structures](Conversion-structures): how structures and rooms are found.
 - [Inference](Conversion-inference): the same approach for sequence roles, rules first, then learned trees.
 - [Structures](Conversion-structures#plans-and-sheets): the plans and sheets the labels were made from.
+- [Structure profiles](Conversion-structure-profiles): what the structures of each class are like, from these guesses.

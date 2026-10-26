@@ -20,7 +20,8 @@ All conversion code lives in [`rs2convert`](Crate-rs2convert) ([`crates/rs2conve
 - [Determinism](Conversion-determinism): why two runs produce byte-identical packs.
 - [Inference](Conversion-inference): links the cache doesn't store (which sequences animate an NPC, an item's equipment slot) and how they can be inferred.
 - [Structures](Conversion-structures): whole buildings found in the map, with their rooms, doors, walls, roofs and contents, as blueprints.
-- [Structure purposes](Conversion-structure-purposes): what each structure and room is likely for, from furnishing categories, minimap icons and shape.
+- [Structure purposes](Conversion-structure-purposes): what each structure and room is likely for, from furnishing categories, minimap icons and shape, by hand-written rules and forests learned from labels, and which structures make up one site.
+- [Structure profiles](Conversion-structure-profiles): what the structures of each class are like across the map (sizes, rooms, how they connect, materials, furnishings), for generating new ones.
 
 ## Source to record mapping
 
